@@ -132,6 +132,30 @@ npm test
 
 ***
 
+## 5. Frequently Asked Questions (UK Legal & Technical FAQ)
+
+### 1. Why must `analytics_storage` also start as `denied` under UK GDPR and PECR?
+
+Under Regulation 6 of PECR and ICO Cookie Guidance, analytics cookies are not strictly necessary and require prior informed consent. Starting `analytics_storage` as `denied` ensures no analytics cookies are set before the visitor opts in.
+
+### 2. Does Consent Mode v2 alone satisfy ICO rules on banner design?
+
+No. While this runtime handles technical signal enforcement and script gating, your CMP UI must also present "Accept All" and "Reject All" with equal prominence on the first layer, with no pre-ticked boxes.
+
+### 3. How are Meta, TikTok, or Hotjar scripts prevented from firing before consent?
+
+Wrap non-Google scripts with `type="text/plain" data-tavardt-consent="marketing"` (or `"analytics"`). The auditor CLI also scans initial HTML to flag any unblocked third-party pixels.
+
+### 4. How do UK users withdraw consent with the same ease as granting it?
+
+Invoke `window.tavardtResetConsent()` from your persistent cookie settings trigger to wipe saved preferences and return all non-essential Consent Mode v2 signals to `denied`.
+
+### 5. How can UK teams automate PECR and Consent Mode v2 checks before deploy?
+
+Run `npx @tavardt-uk/consent-mode-v2-framework https://your-site.co.uk --strict` or add the GitHub Action to your deployment workflow.
+
+***
+
 ## Useful Links
 
 * **Free Web Validator (Browser):** https://tools.tavardt.com/uk/consent-mode-v2-checker/
