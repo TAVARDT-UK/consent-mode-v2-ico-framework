@@ -1,31 +1,28 @@
-# ICO UK GDPR Tag Governance Checklist
+# UK GDPR, PECR & ICO Cookie Governance Checklist
 
-**Marco Regulatório:** ICO Guidance on Cookies & Data Protection Act 2018 (UK GDPR)  
-**Mantido por:** [TAVARDT UK](https://ag.tavardt.com/uk/)  
-
----
-
-## Verificações Técnicas Obrigatórias
-
-* **Prior Consent Enforcement:** Ensure tracking technologies are not executed prior to the receipt of clear user consent.
-* **Equal Prominence for Rejection:** Provide users with a rejection mechanism that is as easy to access as the acceptance option.
-* **PII Leakage Prevention:** Audit dataLayer variables to prevent personal identifiers from being passed to analytics endpoints.
-* **GTM Trigger Sequencing:** Configure conversion tags to fire strictly upon receipt of valid consent update signals.
+**Regulatory Framework:** UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance  
+**Maintained by:** [TAVARDT United Kingdom](https://ag.tavardt.com/uk/)
 
 ---
 
-## Online Technical Tools
+## Mandatory Technical & Legal Controls
 
-Valide a implementação das suas etiquetas utilizando a suíte de diagnósticos da TAVARDT:
-
-* [Consent Mode v2 & UK GDPR Validator](https://tools.tavardt.com/uk/consent-mode-v2-checker/)
-* [HTTP Security Headers Checker](https://tools.tavardt.com/uk/security-headers-check/)
-* [DMARC & Anti-Spoofing Verifier](https://tools.tavardt.com/uk/dmarc-checker/)
-* [Exposed Credentials & Secret Scanner](https://tools.tavardt.com/uk/exposed-files-scanner/)
-* [Full UK Technical Tools Portal](https://tools.tavardt.com/uk/)
+* **PECR Reg. 6 (Strict Prior Consent):** Non-essential cookies (including Google Analytics) must remain `denied` until explicit affirmative consent is given.
+* **ICO Equal Prominence Rule:** "Reject All" must be as prominent as "Accept All" on the first layer without pre-ticked boxes or dark patterns.
+* **Consent Mode v2 Signals:** Declare `ad_storage`, `ad_user_data`, `ad_personalization`, and `analytics_storage` as `denied` before GTM executes.
+* **Third-Party Pixel Gating:** Defer Meta, TikTok, LinkedIn, and session-replay scripts with `type="text/plain" data-tavardt-consent="..."`.
 
 ---
 
-## Consultoria Especializada
+## Online Diagnostic Tools
 
-For tag architecture audits, ICO regulatory alignment, and analytics engineering in the United Kingdom, contact **[TAVARDT UK](https://ag.tavardt.com/uk/contact/)**.
+Validate your tag governance using TAVARDT diagnostics:
+
+* [Consent Mode v2 & UK GDPR & PECR (ICO) Validator](https://tools.tavardt.com/uk/consent-mode-v2-checker/)
+* [TAVARDT United Kingdom Diagnostic Portal](https://tools.tavardt.com/uk/)
+
+---
+
+## Specialized Advisory
+
+For UK GDPR, PECR, and ICO compliance engineering in the United Kingdom, contact **[TAVARDT United Kingdom](https://ag.tavardt.com/uk/contact/)**.
