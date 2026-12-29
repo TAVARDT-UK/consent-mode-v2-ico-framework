@@ -1,7 +1,7 @@
 # UK GDPR, PECR & ICO Cookie Governance Checklist
 
 **Regulatory Framework:** UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance  
-**Maintained by:** [TAVARDT United Kingdom](https://ag.tavardt.com/uk/)
+**Maintained by:** [TAVARDT](https://ag.tavardt.com/uk/)
 
 ---
 
@@ -19,10 +19,10 @@
 Validate your tag governance using TAVARDT diagnostics:
 
 * [Consent Mode v2 & UK GDPR & PECR (ICO) Validator](https://tools.tavardt.com/uk/consent-mode-v2-checker/)
-* [TAVARDT United Kingdom Diagnostic Portal](https://tools.tavardt.com/uk/)
+* [TAVARDT Diagnostic Portal](https://tools.tavardt.com/uk/)
 
 ---
 
 ## Specialized Advisory
 
-For UK GDPR, PECR, and ICO compliance engineering in the United Kingdom, contact **[TAVARDT United Kingdom](https://ag.tavardt.com/uk/contact/)**.
+For UK GDPR, PECR, and ICO compliance engineering in the United Kingdom, contact **[TAVARDT](https://ag.tavardt.com/uk/contact/)**.

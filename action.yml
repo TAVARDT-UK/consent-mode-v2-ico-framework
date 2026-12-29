@@ -1,6 +1,6 @@
-name: 'TAVARDT United Kingdom — Consent Mode v2 & UK GDPR & PECR (ICO) Auditor'
+name: 'TAVARDT: Consent Mode v2 & UK GDPR & PECR (ICO) Auditor'
 description: 'Audits URLs or HTML files for Google Consent Mode v2, pre-consent pixel blocking, and UK GDPR & PECR (ICO) compliance.'
-author: 'TAVARDT United Kingdom'
+author: 'TAVARDT'
 branding:
   icon: 'shield'
   color: 'blue'

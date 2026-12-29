@@ -1,9 +1,3 @@
-/**
- * Consent Mode v2 & UK GDPR & PECR (ICO) Framework | TAVARDT United Kingdom
- * Technical Standard: UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance
- * Engineered by TAVARDT (https://ag.tavardt.com/uk/)
- */
-
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) {
     module.exports = factory(root);

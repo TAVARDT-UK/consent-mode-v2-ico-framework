@@ -11,7 +11,7 @@
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)](package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance — zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
+UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
 ***
 
@@ -27,7 +27,7 @@ npx @tavardt-uk/consent-mode-v2-framework https://ag.tavardt.com/uk/
 
 ```text
 ==============================================================
-  TAVARDT United Kingdom — Consent Mode v2 & UK GDPR & PECR (ICO) Auditor
+  TAVARDT: Consent Mode v2 & UK GDPR & PECR (ICO) Auditor
 ==============================================================
   Target:  https://ag.tavardt.com/uk/
   Score:   [####################] 100/100 (Grade A+)
