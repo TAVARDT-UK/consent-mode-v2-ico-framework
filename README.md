@@ -13,6 +13,11 @@
 
 UK GDPR, Data Protection Act 2018, Privacy and Electronic Communications Regulations 2003 (PECR Reg. 6), and ICO Cookie Consent Guidance: zero-dependency JavaScript runtime + **`npx` CLI Auditor** + **GitHub Action**.
 
+## Local Regulatory Requirements
+
+" + "
+".join(f"* {it}" for it in r['checklist_items']) + "
+
 ***
 
 ## 1. Audit your site in 5 seconds (CLI)

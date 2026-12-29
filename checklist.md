@@ -23,6 +23,6 @@ Validate your tag governance using TAVARDT diagnostics:
 
 ---
 
-## Specialized Advisory
+## Specialised Advisory
 
 For UK GDPR, PECR, and ICO compliance engineering in the United Kingdom, contact **[TAVARDT](https://ag.tavardt.com/uk/contact/)**.
